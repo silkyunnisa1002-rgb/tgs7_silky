@@ -19,7 +19,7 @@ def deret(n):
 
 
 while True:
-    print("Menu")
+    print("Menu: ")
     print("1. A pangkat B")
     print("2. Hitung 1 - 2/3 + 5/8 - 13/21 +")
     print("0. Keluar")
